@@ -1,0 +1,130 @@
+\documentclass[10pt, a5paper]{article}
+
+\usepackage[top=0.6cm, bottom=0.5cm, left=0.0cm, right=0.0cm]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{multirow}
+\usepackage{xfrac}
+\usepackage{bm}
+\usepackage{gensymb}
+\usepackage{alphabeta}
+\usepackage[table]{xcolor}
+\colorlet{ROW}{blue!10}
+\colorlet{CELL}{blue!25}
+\usepackage{tikz}
+\usetikzlibrary{calc,angles,quotes}
+\tikzset{help lines/.style=very thin}
+\tikzset{My Grid/.style={help lines,color=blue!50}}
+
+
+\pagestyle{empty}
+\setlength{\parindent}{0mm}
+\setlength{\parskip}{0mm}
+
+\usepackage[pdftex, pdfpagelayout=TwoPageRight, pdfstartview={Fit}, unicode=true,
+    pdftitle={Trigonometric Tables},
+    pdfauthor={Carlos Luna-Mota},
+    pdfsubject={Trigonometric tables by Carlos Luna-Mota},
+    pdfcreator={LaTeX},
+    pdfproducer={pdflatex},
+    pdfkeywords={Sin, Cos, Tan}]{hyperref}
+    
+\begin{document}
+    \begin{center}
+        \subsubsection*{TAULES TRIGONOMÈTRIQUES\\\normalfont\emph{\small (diccionari de triangles rectangles)}}
+        \scriptsize
+        \def\arraystretch{1.1}
+        \begin{tabular}{ccccccccc}
+            \emph{angle} & \,\emph{altura} & \emph{base}\, & \,\emph{pendent} & & \emph{angle} & \,\emph{altura} & \emph{base}\, & \emph{pendent} \\
+            \cellcolor{CELL}\textbf{\textalpha} & \cellcolor{CELL}\phantom{\,}\textbf{sin(\textalpha)} & \cellcolor{CELL}\phantom{\,}\textbf{cos(\textalpha)}  & \cellcolor{CELL}\phantom{\,}\textbf{tan(\textalpha)}     & \cellcolor{white}$\quad\;\;$ & \cellcolor{CELL}\textbf{\textalpha}  & \cellcolor{CELL}\phantom{\,}\textbf{sin(\textalpha)}    & \cellcolor{CELL}\phantom{\,}\textbf{cos(\textalpha)}  & \cellcolor{CELL}\textbf{tan(\textalpha)}     \\
+            \cellcolor{CELL}\textbf{\phantom{0}0\degree} & \phantom{\,} 0.0000... & \phantom{\,} 1.0000... & \phantom{\,} 0.0000... & \cellcolor{white} & \cellcolor{CELL}\textbf{45\degree} & \phantom{\,} 0.7071... & \phantom{\,} 0.7071... & \phantom{\,} 1.0000... \\\rowcolor{ROW}
+            \cellcolor{CELL}\textbf{\phantom{0}1\degree} & \phantom{\,} 0.0175... & \phantom{\,} 0.9998... & \phantom{\,} 0.0175... & \cellcolor{white} & \cellcolor{CELL}\textbf{46\degree} & \phantom{\,} 0.7193... & \phantom{\,} 0.6947... & \phantom{\,} 1.0355... \\
+            \cellcolor{CELL}\textbf{\phantom{0}2\degree} & \phantom{\,} 0.0349... & \phantom{\,} 0.9994... & \phantom{\,} 0.0349... & \cellcolor{white} & \cellcolor{CELL}\textbf{47\degree} & \phantom{\,} 0.7314... & \phantom{\,} 0.6820... & \phantom{\,} 1.0724... \\\rowcolor{ROW}
+            \cellcolor{CELL}\textbf{\phantom{0}3\degree} & \phantom{\,} 0.0523... & \phantom{\,} 0.9986... & \phantom{\,} 0.0524... & \cellcolor{white} & \cellcolor{CELL}\textbf{48\degree} & \phantom{\,} 0.7431... & \phantom{\,} 0.6691... & \phantom{\,} 1.1106... \\
+            \cellcolor{CELL}\textbf{\phantom{0}4\degree} & \phantom{\,} 0.0698... & \phantom{\,} 0.9976... & \phantom{\,} 0.0699... & \cellcolor{white} & \cellcolor{CELL}\textbf{49\degree} & \phantom{\,} 0.7547... & \phantom{\,} 0.6561... & \phantom{\,} 1.1504... \\\rowcolor{ROW}
+            \cellcolor{CELL}\textbf{\phantom{0}5\degree} & \phantom{\,} 0.0872... & \phantom{\,} 0.9962... & \phantom{\,} 0.0875... & \cellcolor{white} & \cellcolor{CELL}\textbf{50\degree} & \phantom{\,} 0.7660... & \phantom{\,} 0.6428... & \phantom{\,} 1.1918... \\
+            \cellcolor{CELL}\textbf{\phantom{0}6\degree} & \phantom{\,} 0.1045... & \phantom{\,} 0.9945... & \phantom{\,} 0.1051... & \cellcolor{white} & \cellcolor{CELL}\textbf{51\degree} & \phantom{\,} 0.7771... & \phantom{\,} 0.6293... & \phantom{\,} 1.2349... \\\rowcolor{ROW}
+            \cellcolor{CELL}\textbf{\phantom{0}7\degree} & \phantom{\,} 0.1219... & \phantom{\,} 0.9925... & \phantom{\,} 0.1228... & \cellcolor{white} & \cellcolor{CELL}\textbf{52\degree} & \phantom{\,} 0.7880... & \phantom{\,} 0.6157... & \phantom{\,} 1.2799... \\
+            \cellcolor{CELL}\textbf{\phantom{0}8\degree} & \phantom{\,} 0.1392... & \phantom{\,} 0.9903... & \phantom{\,} 0.1405... & \cellcolor{white} & \cellcolor{CELL}\textbf{53\degree} & \phantom{\,} 0.7986... & \phantom{\,} 0.6018... & \phantom{\,} 1.3270... \\\rowcolor{ROW}
+            \cellcolor{CELL}\textbf{\phantom{0}9\degree} & \phantom{\,} 0.1564... & \phantom{\,} 0.9877... & \phantom{\,} 0.1584... & \cellcolor{white} & \cellcolor{CELL}\textbf{54\degree} & \phantom{\,} 0.8090... & \phantom{\,} 0.5878... & \phantom{\,} 1.3764... \\
+            \cellcolor{CELL}\textbf{10\degree} & \phantom{\,} 0.1736... & \phantom{\,} 0.9848... & \phantom{\,} 0.1763... & \cellcolor{white} & \cellcolor{CELL}\textbf{55\degree} & \phantom{\,} 0.8192... & \phantom{\,} 0.5736... & \phantom{\,} 1.4281... \\\rowcolor{ROW}
+            \cellcolor{CELL}\textbf{11\degree} & \phantom{\,} 0.1908... & \phantom{\,} 0.9816... & \phantom{\,} 0.1944... & \cellcolor{white} & \cellcolor{CELL}\textbf{56\degree} & \phantom{\,} 0.8290... & \phantom{\,} 0.5592... & \phantom{\,} 1.4826... \\
+            \cellcolor{CELL}\textbf{12\degree} & \phantom{\,} 0.2079... & \phantom{\,} 0.9781... & \phantom{\,} 0.2126... & \cellcolor{white} & \cellcolor{CELL}\textbf{57\degree} & \phantom{\,} 0.8387... & \phantom{\,} 0.5446... & \phantom{\,} 1.5399... \\\rowcolor{ROW}
+            \cellcolor{CELL}\textbf{13\degree} & \phantom{\,} 0.2250... & \phantom{\,} 0.9744... & \phantom{\,} 0.2309... & \cellcolor{white} & \cellcolor{CELL}\textbf{58\degree} & \phantom{\,} 0.8480... & \phantom{\,} 0.5299... & \phantom{\,} 1.6003... \\
+            \cellcolor{CELL}\textbf{14\degree} & \phantom{\,} 0.2419... & \phantom{\,} 0.9703... & \phantom{\,} 0.2493... & \cellcolor{white} & \cellcolor{CELL}\textbf{59\degree} & \phantom{\,} 0.8572... & \phantom{\,} 0.5150... & \phantom{\,} 1.6643... \\\rowcolor{ROW}
+            \cellcolor{CELL}\textbf{15\degree} & \phantom{\,} 0.2588... & \phantom{\,} 0.9659... & \phantom{\,} 0.2679... & \cellcolor{white} & \cellcolor{CELL}\textbf{60\degree} & \phantom{\,} 0.8660... & \phantom{\,} 0.5000... & \phantom{\,} 1.7321... \\
+            \cellcolor{CELL}\textbf{16\degree} & \phantom{\,} 0.2756... & \phantom{\,} 0.9613... & \phantom{\,} 0.2867... & \cellcolor{white} & \cellcolor{CELL}\textbf{61\degree} & \phantom{\,} 0.8746... & \phantom{\,} 0.4848... & \phantom{\,} 1.8040... \\\rowcolor{ROW}
+            \cellcolor{CELL}\textbf{17\degree} & \phantom{\,} 0.2924... & \phantom{\,} 0.9563... & \phantom{\,} 0.3057... & \cellcolor{white} & \cellcolor{CELL}\textbf{62\degree} & \phantom{\,} 0.8829... & \phantom{\,} 0.4695... & \phantom{\,} 1.8807... \\
+            \cellcolor{CELL}\textbf{18\degree} & \phantom{\,} 0.3090... & \phantom{\,} 0.9511... & \phantom{\,} 0.3249... & \cellcolor{white} & \cellcolor{CELL}\textbf{63\degree} & \phantom{\,} 0.8910... & \phantom{\,} 0.4540... & \phantom{\,} 1.9626... \\\rowcolor{ROW}
+            \cellcolor{CELL}\textbf{19\degree} & \phantom{\,} 0.3256... & \phantom{\,} 0.9455... & \phantom{\,} 0.3443... & \cellcolor{white} & \cellcolor{CELL}\textbf{64\degree} & \phantom{\,} 0.8988... & \phantom{\,} 0.4384... & \phantom{\,} 2.0503... \\
+            \cellcolor{CELL}\textbf{20\degree} & \phantom{\,} 0.3420... & \phantom{\,} 0.9397... & \phantom{\,} 0.3640... & \cellcolor{white} & \cellcolor{CELL}\textbf{65\degree} & \phantom{\,} 0.9063... & \phantom{\,} 0.4226... & \phantom{\,} 2.1445... \\\rowcolor{ROW}
+            \cellcolor{CELL}\textbf{21\degree} & \phantom{\,} 0.3584... & \phantom{\,} 0.9336... & \phantom{\,} 0.3839... & \cellcolor{white} & \cellcolor{CELL}\textbf{66\degree} & \phantom{\,} 0.9135... & \phantom{\,} 0.4067... & \phantom{\,} 2.2460... \\
+            \cellcolor{CELL}\textbf{22\degree} & \phantom{\,} 0.3746... & \phantom{\,} 0.9272... & \phantom{\,} 0.4040... & \cellcolor{white} & \cellcolor{CELL}\textbf{67\degree} & \phantom{\,} 0.9205... & \phantom{\,} 0.3907... & \phantom{\,} 2.3559... \\\rowcolor{ROW}
+            \cellcolor{CELL}\textbf{23\degree} & \phantom{\,} 0.3907... & \phantom{\,} 0.9205... & \phantom{\,} 0.4245... & \cellcolor{white} & \cellcolor{CELL}\textbf{68\degree} & \phantom{\,} 0.9272... & \phantom{\,} 0.3746... & \phantom{\,} 2.4751... \\
+            \cellcolor{CELL}\textbf{24\degree} & \phantom{\,} 0.4067... & \phantom{\,} 0.9135... & \phantom{\,} 0.4452... & \cellcolor{white} & \cellcolor{CELL}\textbf{69\degree} & \phantom{\,} 0.9336... & \phantom{\,} 0.3584... & \phantom{\,} 2.6051... \\\rowcolor{ROW}
+            \cellcolor{CELL}\textbf{25\degree} & \phantom{\,} 0.4226... & \phantom{\,} 0.9063... & \phantom{\,} 0.4663... & \cellcolor{white} & \cellcolor{CELL}\textbf{70\degree} & \phantom{\,} 0.9397... & \phantom{\,} 0.3420... & \phantom{\,} 2.7475... \\
+            \cellcolor{CELL}\textbf{26\degree} & \phantom{\,} 0.4384... & \phantom{\,} 0.8988... & \phantom{\,} 0.4877... & \cellcolor{white} & \cellcolor{CELL}\textbf{71\degree} & \phantom{\,} 0.9455... & \phantom{\,} 0.3256... & \phantom{\,} 2.9042... \\\rowcolor{ROW}
+            \cellcolor{CELL}\textbf{27\degree} & \phantom{\,} 0.4540... & \phantom{\,} 0.8910... & \phantom{\,} 0.5095... & \cellcolor{white} & \cellcolor{CELL}\textbf{72\degree} & \phantom{\,} 0.9511... & \phantom{\,} 0.3090... & \phantom{\,} 3.0777... \\
+            \cellcolor{CELL}\textbf{28\degree} & \phantom{\,} 0.4695... & \phantom{\,} 0.8829... & \phantom{\,} 0.5317... & \cellcolor{white} & \cellcolor{CELL}\textbf{73\degree} & \phantom{\,} 0.9563... & \phantom{\,} 0.2924... & \phantom{\,} 3.2709... \\\rowcolor{ROW}
+            \cellcolor{CELL}\textbf{29\degree} & \phantom{\,} 0.4848... & \phantom{\,} 0.8746... & \phantom{\,} 0.5543... & \cellcolor{white} & \cellcolor{CELL}\textbf{74\degree} & \phantom{\,} 0.9613... & \phantom{\,} 0.2756... & \phantom{\,} 3.4874... \\
+            \cellcolor{CELL}\textbf{30\degree} & \phantom{\,} 0.5000... & \phantom{\,} 0.8660... & \phantom{\,} 0.5774... & \cellcolor{white} & \cellcolor{CELL}\textbf{75\degree} & \phantom{\,} 0.9659... & \phantom{\,} 0.2588... & \phantom{\,} 3.7321... \\\rowcolor{ROW}
+            \cellcolor{CELL}\textbf{31\degree} & \phantom{\,} 0.5150... & \phantom{\,} 0.8572... & \phantom{\,} 0.6009... & \cellcolor{white} & \cellcolor{CELL}\textbf{76\degree} & \phantom{\,} 0.9703... & \phantom{\,} 0.2419... & \phantom{\,} 4.0108... \\
+            \cellcolor{CELL}\textbf{32\degree} & \phantom{\,} 0.5299... & \phantom{\,} 0.8480... & \phantom{\,} 0.6249... & \cellcolor{white} & \cellcolor{CELL}\textbf{77\degree} & \phantom{\,} 0.9744... & \phantom{\,} 0.2250... & \phantom{\,} 4.3315... \\\rowcolor{ROW}
+            \cellcolor{CELL}\textbf{33\degree} & \phantom{\,} 0.5446... & \phantom{\,} 0.8387... & \phantom{\,} 0.6494... & \cellcolor{white} & \cellcolor{CELL}\textbf{78\degree} & \phantom{\,} 0.9781... & \phantom{\,} 0.2079... & \phantom{\,} 4.7046... \\
+            \cellcolor{CELL}\textbf{34\degree} & \phantom{\,} 0.5592... & \phantom{\,} 0.8290... & \phantom{\,} 0.6745... & \cellcolor{white} & \cellcolor{CELL}\textbf{79\degree} & \phantom{\,} 0.9816... & \phantom{\,} 0.1908... & \phantom{\,} 5.1446... \\\rowcolor{ROW}
+            \cellcolor{CELL}\textbf{35\degree} & \phantom{\,} 0.5736... & \phantom{\,} 0.8192... & \phantom{\,} 0.7002... & \cellcolor{white} & \cellcolor{CELL}\textbf{80\degree} & \phantom{\,} 0.9848... & \phantom{\,} 0.1736... & \phantom{\,} 5.6713... \\
+            \cellcolor{CELL}\textbf{36\degree} & \phantom{\,} 0.5878... & \phantom{\,} 0.8090... & \phantom{\,} 0.7265... & \cellcolor{white} & \cellcolor{CELL}\textbf{81\degree} & \phantom{\,} 0.9877... & \phantom{\,} 0.1564... & \phantom{\,} 6.3138... \\\rowcolor{ROW}
+            \cellcolor{CELL}\textbf{37\degree} & \phantom{\,} 0.6018... & \phantom{\,} 0.7986... & \phantom{\,} 0.7536... & \cellcolor{white} & \cellcolor{CELL}\textbf{82\degree} & \phantom{\,} 0.9903... & \phantom{\,} 0.1392... & \phantom{\,} 7.1154... \\
+            \cellcolor{CELL}\textbf{38\degree} & \phantom{\,} 0.6157... & \phantom{\,} 0.7880... & \phantom{\,} 0.7813... & \cellcolor{white} & \cellcolor{CELL}\textbf{83\degree} & \phantom{\,} 0.9925... & \phantom{\,} 0.1219... & \phantom{\,} 8.1443... \\\rowcolor{ROW}
+            \cellcolor{CELL}\textbf{39\degree} & \phantom{\,} 0.6293... & \phantom{\,} 0.7771... & \phantom{\,} 0.8098... & \cellcolor{white} & \cellcolor{CELL}\textbf{84\degree} & \phantom{\,} 0.9945... & \phantom{\,} 0.1045... & \phantom{\,} 9.5144... \\
+            \cellcolor{CELL}\textbf{40\degree} & \phantom{\,} 0.6428... & \phantom{\,} 0.7660... & \phantom{\,} 0.8391... & \cellcolor{white} & \cellcolor{CELL}\textbf{85\degree} & \phantom{\,} 0.9962... & \phantom{\,} 0.0872... & 11.4301... \\\rowcolor{ROW}
+            \cellcolor{CELL}\textbf{41\degree} & \phantom{\,} 0.6561... & \phantom{\,} 0.7547... & \phantom{\,} 0.8693... & \cellcolor{white} & \cellcolor{CELL}\textbf{86\degree} & \phantom{\,} 0.9976... & \phantom{\,} 0.0698... & 14.3007... \\
+            \cellcolor{CELL}\textbf{42\degree} & \phantom{\,} 0.6691... & \phantom{\,} 0.7431... & \phantom{\,} 0.9004... & \cellcolor{white} & \cellcolor{CELL}\textbf{87\degree} & \phantom{\,} 0.9986... & \phantom{\,} 0.0523... & 19.0811... \\\rowcolor{ROW}
+            \cellcolor{CELL}\textbf{43\degree} & \phantom{\,} 0.6820... & \phantom{\,} 0.7314... & \phantom{\,} 0.9325... & \cellcolor{white} & \cellcolor{CELL}\textbf{88\degree} & \phantom{\,} 0.9994... & \phantom{\,} 0.0349... & 28.6363... \\
+            \cellcolor{CELL}\textbf{44\degree} & \phantom{\,} 0.6947... & \phantom{\,} 0.7193... & \phantom{\,} 0.9657... & \cellcolor{white} & \cellcolor{CELL}\textbf{89\degree} & \phantom{\,} 0.9998... & \phantom{\,} 0.0175... & 57.2900... \\\rowcolor{ROW}
+            \cellcolor{CELL}\textbf{45\degree} & \phantom{\,} 0.7071... & \phantom{\,} 0.7071... & \phantom{\,} 1.0000... & \cellcolor{white} & \cellcolor{CELL}\textbf{90\degree} & \phantom{\,} 1.0000... & \phantom{\,} 0.0000... & $\infty$ \\
+            %\emph{angle} & \,\emph{altura} & \emph{base}\, & \,\emph{pendent} & & \emph{angle} & \,\emph{altura} & \emph{base}\, & \emph{pendent} \\
+        \end{tabular}
+    \end{center}
+
+    \begin{center}
+        \begin{minipage}{0.5\textwidth}
+            \begin{center}
+                \scriptsize
+                \def\arraystretch{2}
+                \begin{tabular}{rccc}
+                    \cellcolor{CELL}\textbf{\textalpha\;\,} & \cellcolor{CELL}\textbf{sin(\textalpha)} & \cellcolor{CELL}\textbf{cos(\textalpha)} & \cellcolor{CELL}\textbf{tan(\textalpha)} \\
+                    \cellcolor{CELL}\textbf{ 0\degree}  & $\sqrt{0/4}$ & $\sqrt{4/4}$ & $\sqrt{0/4}$ \\
+                    \cellcolor{CELL}\textbf{30\degree}  & $\sqrt{1/4}$ & $\sqrt{3/4}$ & $\sqrt{1/3}$ \\
+                    \cellcolor{CELL}\textbf{45\degree}  & $\sqrt{2/4}$ & $\sqrt{2/4}$ & $\sqrt{2/2}$ \\
+                    \cellcolor{CELL}\textbf{60\degree}  & $\sqrt{3/4}$ & $\sqrt{1/4}$ & $\sqrt{3/1}$ \\
+                    \cellcolor{CELL}\textbf{90\degree}  & $\sqrt{4/4}$ & $\sqrt{0/4}$ & $\sqrt{4/0}$ \\
+                \end{tabular}
+            \end{center}
+        \end{minipage}\begin{minipage}{0.5\textwidth}
+            \scriptsize
+            \hspace{0.5em} \begin{tikzpicture}
+                \coordinate (A) at (  0,  0);
+                \coordinate (B) at (8/5,6/5);
+                \coordinate (C) at (8/5,  0);
+                \pic[fill=blue!25, draw, angle radius=0.8cm, angle eccentricity=0.7, "\textbf{\textalpha}", very thick] {angle=C--A--B};
+                \draw[very thick] (B) -- (C) node[midway, right]{\textbf{sin(\textalpha)}};
+                \draw[very thick] (A) -- (C) node[midway, below]{\textbf{cos(\textalpha)}};
+                \draw[very thick] (A) -- (B) node[midway, above left]{\textbf{1}};
+                \draw[very thick] (A) -- (B) -- (C) -- (A) -- (B);
+                \draw[very thick] (C) -- +(-1/4,0) -- +(-1/4,1/4) -- +(0,1/4) -- +(0,0);
+                \coordinate (AA) at (    3,  0);
+                \coordinate (BB) at (8/4+3,6/4);
+                \coordinate (CC) at (8/4+3,  0);
+                \pic[fill=blue!25, draw, angle radius=0.8cm, angle eccentricity=0.7, "\textbf{\textalpha}", very thick] {angle=CC--AA--BB};
+                \draw[very thick] (BB) -- (CC) node[midway, right]{\textbf{tan(\textalpha)}};
+                \draw[very thick] (AA) -- (CC) node[midway, below]{\textbf{1}};
+                %\draw[very thick] (AA) -- (BB) node[midway, anchor=center, above, rotate=37]{\textbf{1/cos(\textalpha)}};
+                \draw[very thick] (AA) -- (BB) -- (CC) -- (AA) -- (BB);
+                \draw[very thick] (CC) -- +(-1/4,0) -- +(-1/4,1/4) -- +(0,1/4) -- +(0,0);
+            \end{tikzpicture}\\
+            
+            \fbox{$\displaystyle\text{\textbf{sin(\textalpha)}}^2+\text{\textbf{cos(\textalpha)}}^2 = \text{\textbf{1}}^2$}\qquad\fbox{$\displaystyle\frac{\text{\textbf{sin(\textalpha)}}}{\text{\textbf{cos(\textalpha)}}}=\text{\textbf{tan(\textalpha)}}$}\\
+        \end{minipage}
+    \end{center}
+\end{document} 
+
